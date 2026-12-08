@@ -1,0 +1,116 @@
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/hanken-grotesk";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Brand tokens are injected from src/config/school.ts in the root layout.
+   These are fallbacks only. Values are space-separated RGB channels. */
+:root {
+  --brand: 20 37 63;
+  --brand-deep: 11 23 41;
+  --brand-soft: 44 66 99;
+  --accent: 179 144 98;
+  --accent-soft: 232 220 199;
+  --ivory: 247 243 235;
+  --ivory-dim: 238 232 220;
+  --ink: 30 34 41;
+  --ink-soft: 74 79 89;
+  --ink-mute: 112 116 124;
+  --line: 222 215 201;
+  --header-h: 72px;
+  /* aligns edge-to-edge rails with the .container content edge */
+  --gutter: 1.25rem;
+  --max: 1440px;
+  --rail-pad: max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter)));
+}
+@media (min-width: 768px) { :root { --gutter: 2rem; } }
+@media (min-width: 1280px) { :root { --gutter: 2.75rem; } }
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 16px); }
+  body {
+    @apply bg-ivory text-ink font-sans antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    font-feature-settings: "ss01", "cv11";
+    overflow-x: clip;
+  }
+  h1, h2, h3, h4 { @apply font-display text-brand-deep; font-optical-sizing: auto; font-variation-settings: "SOFT" 30, "WONK" 0; }
+  ::selection { background: rgb(var(--accent) / 0.35); color: rgb(var(--brand-deep)); }
+  :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 2px; }
+  a { text-underline-offset: 0.22em; }
+}
+
+@layer components {
+  .container { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[0.72rem] font-semibold uppercase tracking-eyebrow text-accent;
+  }
+  .eyebrow::before { content: ""; @apply block h-px w-8 bg-current; }
+  .eyebrow-light { @apply text-accent-soft; }
+
+  .btn {
+    @apply relative inline-flex min-h-[48px] items-center justify-center gap-2.5 overflow-hidden px-6 text-[0.95rem] font-semibold tracking-[0.01em] transition-all duration-300 ease-out;
+    border-radius: 2px;
+  }
+  .btn:active { transform: translateY(1px) scale(0.99); }
+  .btn-primary { @apply bg-brand text-ivory hover:bg-brand-deep; box-shadow: inset 0 -2px 0 rgb(var(--accent)); }
+  .btn-accent { @apply bg-accent text-brand-deep hover:bg-accent-soft; }
+  .btn-ghost { @apply border border-brand/25 text-brand-deep hover:border-brand hover:bg-brand hover:text-ivory; }
+  .btn-ghost-light { @apply border border-ivory/40 text-ivory backdrop-blur-[2px] hover:border-ivory hover:bg-ivory hover:text-brand-deep; }
+  .btn .arrow { @apply transition-transform duration-300 ease-out; }
+  .btn:hover .arrow { transform: translateX(4px); }
+
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px; background-position: 0 100%; background-repeat: no-repeat;
+    transition: background-size 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .link-underline:hover, .group:hover .link-underline { background-size: 100% 1px; }
+
+  .hairline { @apply border-line; }
+  .card { @apply border border-line bg-white/60 transition-all duration-500 ease-out; border-radius: 3px; }
+  .card-hover:hover { @apply -translate-y-1 border-accent/50 bg-white shadow-lift; }
+
+  .prose-school p { @apply mb-5 text-ink-soft; }
+  .prose-school p:last-child { @apply mb-0; }
+
+  /* Editable placeholder marker */
+  .ph {
+    text-decoration: underline dashed rgb(var(--accent) / 0.7);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+
+  .field-label { @apply mb-1.5 block text-sm font-semibold text-brand-deep; }
+  .field {
+    @apply block w-full border border-line bg-white px-4 py-3 text-base text-ink placeholder:text-ink-mute/70 transition-colors duration-200 focus:border-brand focus:outline-none focus:ring-2 focus:ring-accent/30;
+    border-radius: 2px;
+  }
+  .field[aria-invalid="true"] { @apply border-red-700 ring-1 ring-red-700/20; }
+  .field-error { @apply mt-1.5 text-sm font-medium text-red-800; }
+
+  .grain::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.09; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  .table-school { @apply w-full border-collapse text-left text-[0.95rem]; }
+  .table-school th { @apply border-b border-brand/20 bg-ivory-dim/60 px-4 py-3 text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-brand; }
+  .table-school td { @apply border-b border-line px-4 py-3.5 align-top text-ink-soft; }
+  .table-school tbody tr { @apply transition-colors; }
+  .table-school tbody tr:hover { @apply bg-white/70; }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
