@@ -15,7 +15,7 @@ export function Hero() {
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
   const y = useTransform(scrollYProgress, [0, 1], ["0%", reduce ? "0%" : "18%"]);
-  const scale = useTransform(scrollYProgress, [0, 1], [1.06, reduce ? 1.06 : 1.16]);
+  const scale = useTransform(scrollYProgress, [0, 1], [1, reduce ? 1 : 1.08]);
   const fade = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
 
   const rise = (delay: number) => ({
@@ -24,13 +24,30 @@ export function Hero() {
     transition: { duration: 1, delay, ease },
   });
 
+  const loopTrim = (e: React.SyntheticEvent<HTMLVideoElement>) => {
+    if (e.currentTarget.currentTime >= 6) {
+      e.currentTarget.currentTime = 0;
+      void e.currentTarget.play();
+    }
+  };
+
   return (
     <section ref={ref} className="relative isolate flex min-h-[min(92svh,960px)] items-end overflow-hidden bg-brand-deep text-ivory" aria-labelledby="hero-title">
       <motion.div style={{ y, scale }} className="absolute inset-0 -z-10 will-change-transform">
         <Photo label="Main academic building, exterior at golden hour" className="h-full w-full" priority caption={false} sizes="100vw" />
+        <video
+          src="/videos/hero-campus.mp4#t=0,6"
+          autoPlay={!reduce}
+          loop
+          muted
+          playsInline
+          onTimeUpdate={loopTrim}
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full object-cover object-[center_52%] opacity-100 brightness-95 contrast-[1.06]"
+        />
       </motion.div>
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-brand-deep via-brand-deep/55 to-brand-deep/10" />
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-deep/70 via-transparent to-transparent" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-brand-deep/85 via-transparent to-transparent" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-deep/55 via-transparent to-transparent" />
 
       {/* Fine architectural frame */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-4 hidden border border-ivory/10 md:block lg:inset-6" />
