@@ -1,5 +1,3 @@
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { school } from "@/config/school";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
@@ -22,10 +20,6 @@ export function Introduction() {
               <p><T>{`Founded in ${school.established}, ${school.name} has grown into a school community in ${school.location.city} where serious academic work sits alongside sport, the arts and service.`}</T></p>
               <p>We ask a great deal of our students — clear thinking, honest effort and care for others — and we give them the teachers, spaces and opportunities to rise to it.</p>
             </div>
-            <div className="mt-10 flex flex-wrap items-center gap-6">
-              <Link href="/about" className="btn btn-primary">Discover Our School <ArrowRight className="arrow h-4 w-4" /></Link>
-              <Link href="/about/history" className="group text-sm font-semibold text-brand"><span className="link-underline">Our history & heritage</span></Link>
-            </div>
           </Reveal>
         </div>
         <div className="relative lg:col-span-6">
@@ -38,9 +32,9 @@ export function Introduction() {
           <Reveal delay={0.35} className="relative mt-20 max-w-sm bg-white p-7 shadow-soft sm:ml-auto sm:-mt-16 sm:mr-6">
             <p className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-accent">Principal’s message</p>
             <p className="mt-3 line-clamp-4 font-display text-lg leading-snug text-brand-deep"><T>{principalMessage.excerpt}</T></p>
-            <Link href="/about/principals-message" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-brand">
-              <T>{school.principal.name}</T> <ArrowRight className="h-4 w-4" />
-            </Link>
+            <p className="mt-4 text-sm font-semibold text-brand">
+              <T>{school.principal.name}</T>, {school.principal.designation}
+            </p>
           </Reveal>
         </div>
       </div>
