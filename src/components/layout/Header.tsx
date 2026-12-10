@@ -4,8 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowRight, ChevronDown, Menu, Search, X, UserRound, Megaphone } from "lucide-react";
-import { mainNav, utilityNav, type NavItem } from "@/content/navigation";
+import { ArrowRight, ChevronDown, Menu, Search, X, Megaphone } from "lucide-react";
+import { mainNav, type NavItem } from "@/content/navigation";
 import { school } from "@/config/school";
 import type { Announcement } from "@/lib/types";
 import { Crest } from "@/components/ui/Crest";
@@ -57,13 +57,6 @@ function AnnouncementBar({ items }: { items: Announcement[] }) {
             <span>Welcome to <T>{school.name}</T></span>
           )}
         </div>
-        <nav aria-label="Utility" className="hidden items-center gap-5 lg:flex">
-          {utilityNav.map((l) => (
-            <Link key={l.href} href={l.href} className="whitespace-nowrap text-ivory/70 transition-colors hover:text-ivory">
-              {l.label}
-            </Link>
-          ))}
-        </nav>
       </div>
     </div>
   );
@@ -216,13 +209,6 @@ function MobileDrawer({ open, onClose, pathname }: { open: boolean; onClose: () 
                   </li>
                 ))}
               </ul>
-              <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
-                {utilityNav.map((l) => (
-                  <Link key={l.href} href={l.href} onClick={onClose} className="py-1 text-ink-soft hover:text-brand">
-                    {l.label}
-                  </Link>
-                ))}
-              </div>
             </nav>
             <div className="border-t border-line p-5">
               <Link href="/admissions/enquiry" onClick={onClose} className="btn btn-primary w-full">
@@ -307,9 +293,6 @@ export function Header({ announcements }: { announcements: Announcement[] }) {
             <button onClick={() => setSearchOpen(true)} className="grid h-11 w-11 place-items-center text-brand-deep transition-colors hover:text-accent" aria-label="Search the website">
               <Search className="h-5 w-5" />
             </button>
-            <Link href="/parent-portal" className="hidden items-center gap-2 px-3 py-2 text-sm font-semibold text-brand-deep hover:text-brand md:inline-flex">
-              <UserRound className="h-4 w-4 text-accent" /> Parent Portal
-            </Link>
             <Link href="/admissions/enquiry" className="btn btn-primary hidden !min-h-[44px] sm:inline-flex">
               Admission Enquiry <ArrowRight className="arrow h-4 w-4" />
             </Link>
