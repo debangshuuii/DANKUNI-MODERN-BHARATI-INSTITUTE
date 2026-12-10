@@ -21,15 +21,15 @@ export const school = {
   affiliationNumber: "[AFFILIATION NUMBER]",
   schoolCode: "[SCHOOL CODE]",
   type: "Co-Educational",
-  grades: "[PRE-PRIMARY TO GRADE XII]",
+  grades: "KG TO GRADE XII",
   academicYear: "[ACADEMIC YEAR, e.g. 2027–28]",
 
   principal: {
-    name: "[PRINCIPAL NAME]",
+    name: "Bhawana Rai",
     designation: "Principal",
     qualifications: "[QUALIFICATIONS]",
     /** Path inside /public, e.g. "/images/principal.jpg". Leave null to show a placeholder. */
-    portrait: null as string | null,
+    portrait: "/images/principal.jpg" as string | null,
   },
 
   contact: {
@@ -50,8 +50,8 @@ export const school = {
     /** Google Maps directions link for the "Get directions" button. */
     mapDirectionsUrl: "https://maps.app.goo.gl/XEv4XMoFXByfdR3n8",
     officeHours: [
-      { days: "Monday – Friday", hours: "[OFFICE HOURS]" },
-      { days: "Saturday", hours: "[SATURDAY HOURS]" },
+      { days: "Monday – Friday", hours: "10:00 AM – 5:00 PM" },
+      { days: "Saturday", hours: "10:00 AM – 1:00 PM" },
       { days: "Sunday & holidays", hours: "Closed" },
     ],
     departments: [
