@@ -4,7 +4,6 @@ import { pageMeta } from "@/lib/seo";
 import { getAchievements, getAlbums, getNews, getTestimonials } from "@/lib/data";
 import { Hero } from "@/components/home/Hero";
 import { Introduction } from "@/components/home/Introduction";
-import { Stats } from "@/components/home/Stats";
 import { AcademicExcellence } from "@/components/home/AcademicExcellence";
 import { CampusShowcase } from "@/components/home/CampusShowcase";
 import { BeyondClassroom } from "@/components/home/BeyondClassroom";
@@ -31,10 +30,9 @@ export default async function HomePage() {
     <>
       <Hero />
       <Introduction />
-      <Stats />
       <AcademicExcellence />
       <CampusShowcase />
-      <BeyondClassroom />
+      <BeyondClassroom albums={albums} />
       <PrincipalSection />
 
       <section className="py-24 md:py-32" aria-labelledby="achievements-heading">
