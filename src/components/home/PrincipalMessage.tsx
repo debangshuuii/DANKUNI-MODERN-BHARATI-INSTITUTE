@@ -1,12 +1,11 @@
-import Link from "next/link";
-import { ArrowRight, Quote } from "lucide-react";
+import { Quote } from "lucide-react";
 import { school } from "@/config/school";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 import { T } from "@/components/ui/Text";
 
 export const principalMessage = {
-  excerpt: "[OPENING OF THE PRINCIPAL’S MESSAGE — two or three sentences welcoming families and describing what the school stands for. To be written or approved by the Principal.]",
+  excerpt: "We believe in nurturing young minds through quality education, strong values and discipline, inspiring every child to learn, grow and succeed.",
   full: [
     "[PARAGRAPH 1 — Welcome and the Principal’s view of the school’s purpose.]",
     "[PARAGRAPH 2 — How the school approaches learning, character and the wellbeing of each child.]",
@@ -39,11 +38,8 @@ export function PrincipalSection({ full = false }: { full?: boolean }) {
             <div className="mt-10 flex flex-wrap items-end justify-between gap-6 border-t border-line pt-6">
               <div>
                 <p className="font-display text-3xl italic text-brand" style={{ fontVariationSettings: '"SOFT" 100, "WONK" 1' }}><T>{p.name}</T></p>
-                <p className="mt-1 text-sm text-ink-mute"><T>{`${p.designation} · ${p.qualifications}`}</T></p>
+                <p className="mt-1 text-sm text-ink-mute"><T>{p.designation}</T></p>
               </div>
-              {!full && (
-                <Link href="/about/principals-message" className="btn btn-ghost">Read full message <ArrowRight className="arrow h-4 w-4" /></Link>
-              )}
             </div>
           </Reveal>
         </div>
