@@ -24,8 +24,7 @@ export async function Footer() {
             <p className="mt-4 max-w-xl font-display text-3xl leading-tight text-ivory md:text-4xl">Visit the campus. Meet our teachers. See the school for yourself.</p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <Link href="/admissions/enquiry" className="btn btn-accent">Admission Enquiry <ArrowRight className="arrow h-4 w-4" /></Link>
-            <Link href="/admissions/prospectus" className="btn btn-ghost-light">Download Prospectus</Link>
+            <Link href="/contact" className="btn btn-accent">Admission Enquiry <ArrowRight className="arrow h-4 w-4" /></Link>
           </div>
         </div>
       </div>
