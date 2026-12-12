@@ -29,8 +29,7 @@ export const mainNav: NavItem[] = [
     label: "Admissions",
     href: "/contact",
     groups: [
-      { title: "Applying", links: [{ label: "Admission Overview", href: "/admissions" }, ...linksFor(admissions, ["procedure", "eligibility", "important-dates", "documents", "guidelines"])] },
-      { title: "Online", links: linksFor(admissions, ["apply", "enquiry", "status", "faq", "fee-structure", "prospectus"]) },
+      { title: "Offline Enquiry", links: [{ label: "Admission Enquiry", href: "/contact" }] },
     ],
     feature: { title: "Admissions [ACADEMIC YEAR]", text: "Begin with an enquiry — our admissions team will guide you through each step.", href: "/admissions/enquiry", cta: "Make an enquiry", photo: "Families on a campus tour" },
   },
