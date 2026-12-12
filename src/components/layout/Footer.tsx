@@ -35,8 +35,11 @@ export async function Footer() {
             <Crest className="h-12 w-12" light />
             <span className="font-display text-2xl text-ivory"><T>{school.name}</T></span>
           </Link>
-          <p className="mt-5 max-w-sm text-[0.95rem] leading-relaxed">
-            <T>{`${school.tagline}. A ${school.board} school in ${school.location.city}, educating young people since ${school.established}.`}</T>
+          <p className="mt-5 max-w-sm font-display text-lg italic leading-snug text-accent-soft">
+            <T>{`${school.tagline}.`}</T>
+          </p>
+          <p className="mt-2 max-w-sm text-[0.95rem] leading-relaxed">
+            <T>{`A ${school.board} school in ${school.location.city}, educating young people since ${school.established}.`}</T>
           </p>
           <SocialLinks light className="mt-6" />
         </div>
