@@ -22,7 +22,7 @@ export const school = {
   schoolCode: "[SCHOOL CODE]",
   type: "Co-Educational",
   grades: "KG TO GRADE XII",
-  academicYear: "[ACADEMIC YEAR, e.g. 2027–28]",
+  academicYear: "2027–2028",
 
   principal: {
     name: "Bhawana Rai",
