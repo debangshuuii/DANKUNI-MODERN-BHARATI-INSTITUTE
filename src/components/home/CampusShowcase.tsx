@@ -12,7 +12,7 @@ const spaces = [
   { title: "Computer Laboratories", href: "/campus/computer-labs", photo: "Students coding in the computer laboratory", text: "Programming and digital skills." },
   { title: "Assemblies", href: "/campus/auditorium", photo: "Morning assembly in the school quadrangle", text: "Assemblies and ceremonies." },
   { title: "Sports Grounds", href: "/campus/sports", photo: "Students on the school playing field", text: "Fields, courts and coaching." },
-  { title: "Activity Rooms", href: "/campus/art-music", photo: "Art studio with student paintings", text: "Art, music and dance studios." },
+  { title: "Co-Curricular Activities", href: "/campus/art-music", photo: "Students in NCC training", text: "NCC training." },
 ];
 
 export function CampusShowcase() {
