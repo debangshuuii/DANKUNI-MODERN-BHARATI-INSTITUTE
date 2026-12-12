@@ -23,4 +23,5 @@ export const photos: Record<string, string> = {
   "Portrait of the Principal": "/images/principal.jpg",
   "Students receiving results in the school hall": "/images/academic-achievements.jpg",
   "Students in NCC training": "/images/ncc-training.jpg",
+  "Families on a campus tour": "/images/admissions-campus.jpg",
 };
