@@ -5,9 +5,6 @@ import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 import { T } from "@/components/ui/Text";
 
-const steps = ["Enquire", "Visit the campus", "Apply online", "Interaction", "Confirmation"];
-const dates: [string, string][] = [["Registration opens", "[DATE]"], ["Last date to apply", "[DATE]"], ["Interactions", "[DATE RANGE]"], ["Session begins", "[DATE]"]];
-
 export function AdmissionsCta() {
   return (
     <section className="relative isolate overflow-hidden bg-brand-deep py-24 text-ivory md:py-32" aria-labelledby="admissions-cta">
