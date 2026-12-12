@@ -2,7 +2,7 @@ import type { GalleryAlbum } from "@/lib/types";
 import { Photo } from "@/components/ui/Photo";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
-const fallbackItems = Array.from({ length: 15 }, (_, i) => {
+const fallbackItems = Array.from({ length: 19 }, (_, i) => {
   const num = String(i + 1).padStart(2, "0");
   return {
     id: `gallery-${num}`,
