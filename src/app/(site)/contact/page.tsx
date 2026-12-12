@@ -61,7 +61,7 @@ export default async function ContactPage() {
       <section className="border-t border-line bg-ivory-dim/50 py-16 md:py-24" aria-labelledby="departments">
         <div className="container">
           <h2 id="departments" className="text-display-md">Department contacts</h2>
-          <ul className="mt-10 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-10 grid max-w-2xl gap-px overflow-hidden border border-line bg-line">
             {school.contact.departments.map((d) => (
               <li key={d.name} className="bg-ivory p-6">
                 <p className="font-display text-xl text-brand-deep">{d.name}</p>
