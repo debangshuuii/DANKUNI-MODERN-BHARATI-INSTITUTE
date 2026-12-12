@@ -71,9 +71,9 @@ export function Hero() {
             <T>{`${school.name} offers a rigorous ${school.board} education from ${school.grades}, in a community where every child is known, challenged and encouraged to grow.`}</T>
           </motion.p>
           <motion.div {...rise(0.75)} className="flex flex-wrap gap-3 md:col-span-6 md:justify-end">
-            <Link href="/about" className="btn btn-accent">
+            <a href="#introduction" className="btn btn-accent">
               Explore Our School <ArrowRight className="arrow h-4 w-4" />
-            </Link>
+            </a>
             <Link href="/admissions" className="btn btn-ghost-light">
               Admissions Open
             </Link>
