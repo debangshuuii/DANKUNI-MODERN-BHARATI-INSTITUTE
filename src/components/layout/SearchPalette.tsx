@@ -8,7 +8,7 @@ import { ArrowRight, CornerDownLeft, Loader2, Search, X } from "lucide-react";
 import { searchIndex, type SearchItem } from "@/lib/search";
 
 const quick = [
-  { title: "Admission Enquiry", href: "/admissions/enquiry" },
+  { title: "Admission Enquiry", href: "/contact" },
   { title: "Apply Online", href: "/admissions/apply" },
   { title: "Academic Calendar", href: "/news/calendar" },
   { title: "Notice Board", href: "/news/notices" },
