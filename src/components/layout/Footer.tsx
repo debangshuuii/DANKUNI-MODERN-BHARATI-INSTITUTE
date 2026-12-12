@@ -44,25 +44,7 @@ export async function Footer() {
           <SocialLinks light className="mt-6" />
         </div>
 
-        <nav aria-label="Quick links" className="lg:col-span-2">
-          <p className="mb-5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-accent">Explore</p>
-          <ul className="space-y-2.5 text-[0.95rem]">
-            {quick.map((l) => (
-              <li key={l.href}><Link href={l.href} className="link-underline hover:text-ivory">{l.label}</Link></li>
-            ))}
-          </ul>
-        </nav>
-
-        <nav aria-label="Important links" className="lg:col-span-3">
-          <p className="mb-5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-accent">Important</p>
-          <ul className="space-y-2.5 text-[0.95rem]">
-            {important.map((l) => (
-              <li key={l.href}><Link href={l.href} className="link-underline hover:text-ivory">{l.label}</Link></li>
-            ))}
-          </ul>
-        </nav>
-
-        <div className="md:col-span-2 lg:col-span-3">
+        <div className="lg:col-span-6">
           <p className="mb-5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-accent">Contact</p>
           <address className="space-y-4 text-[0.95rem] not-italic">
             <p className="flex gap-3"><MapPin className="mt-1 h-4 w-4 shrink-0 text-accent" aria-hidden="true" /><span><T>{c.address}</T></span></p>
