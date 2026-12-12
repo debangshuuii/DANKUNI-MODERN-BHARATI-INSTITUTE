@@ -21,4 +21,5 @@ export const photos: Record<string, string> = {
   "Morning assembly in the school quadrangle": "/images/assemblies.jpg",
   "Students on the school playing field": "/images/sports-ground.jpg",
   "Portrait of the Principal": "/images/principal.jpg",
+  "Students receiving results in the school hall": "/images/academic-achievements.jpg",
 };
