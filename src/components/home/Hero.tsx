@@ -74,7 +74,7 @@ export function Hero() {
             <a href="#introduction" className="btn btn-accent">
               Explore Our School <ArrowRight className="arrow h-4 w-4" />
             </a>
-            <Link href="/admissions" className="btn btn-ghost-light">
+            <Link href="/contact" className="btn btn-ghost-light">
               Admissions Open
             </Link>
           </motion.div>
