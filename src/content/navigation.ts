@@ -31,7 +31,7 @@ export const mainNav: NavItem[] = [
     groups: [
       { title: "Offline Enquiry", links: [{ label: "Admission Enquiry", href: "/contact" }] },
     ],
-    feature: { title: "Admissions", text: "Begin with an enquiry — our admissions team will guide you through each step.", href: "/contact", cta: "Contact school office", photo: "Families on a campus tour" },
+    feature: { title: "Admissions", text: "Admissions are handled offline at the school office — visit or contact us to enquire.", href: "/contact", cta: "Contact school office", photo: "Families on a campus tour" },
   },
   {
     label: "News & Events",
