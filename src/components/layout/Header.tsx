@@ -76,10 +76,6 @@ function MegaPanel({ item, onNavigate }: { item: NavItem; onNavigate: () => void
       <div className="container grid grid-cols-12 gap-10 py-10">
         <div className="col-span-3">
           <p className="eyebrow">{item.label}</p>
-          <Link href={item.href} onClick={onNavigate} className="group mt-4 block font-display text-3xl leading-tight text-brand-deep">
-            <span className="link-underline">Explore {item.label}</span>
-            <ArrowRight className="ml-2 inline h-5 w-5 text-accent transition-transform group-hover:translate-x-1" />
-          </Link>
         </div>
         <div className={`${item.feature ? "col-span-6" : "col-span-9"} grid gap-8`} style={{ gridTemplateColumns: `repeat(${item.groups!.length}, minmax(0,1fr))` }}>
           {item.groups!.map((g) => (
