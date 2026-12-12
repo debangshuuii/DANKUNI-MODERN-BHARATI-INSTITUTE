@@ -207,7 +207,7 @@ function MobileDrawer({ open, onClose, pathname }: { open: boolean; onClose: () 
               </ul>
             </nav>
             <div className="border-t border-line p-5">
-              <Link href="/admissions/enquiry" onClick={onClose} className="btn btn-primary w-full">
+              <Link href="/contact" onClick={onClose} className="btn btn-primary w-full">
                 Admission Enquiry <ArrowRight className="arrow h-4 w-4" />
               </Link>
             </div>
