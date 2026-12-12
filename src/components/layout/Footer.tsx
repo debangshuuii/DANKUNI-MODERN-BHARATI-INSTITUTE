@@ -7,17 +7,6 @@ import { T } from "@/components/ui/Text";
 import { MapEmbed } from "./MapEmbed";
 import { SocialLinks } from "./Social";
 
-const important = [
-  { label: "Mandatory Public Disclosure", href: "/mandatory-disclosure" },
-  { label: "Download Centre", href: "/downloads" },
-  { label: "Academic Calendar", href: "/news/calendar" },
-  { label: "Notice Board", href: "/news/notices" },
-  { label: "Fee Structure", href: "/admissions/fee-structure" },
-  { label: "Parent Portal", href: "/parent-portal" },
-  { label: "Student Portal", href: "/student-portal" },
-  { label: "Careers", href: "/careers" },
-];
-
 export async function Footer() {
   const c = await getContact();
   const tel = telHref(c.phone);
