@@ -65,8 +65,8 @@ export default async function ContactPage() {
             {school.contact.departments.map((d) => (
               <li key={d.name} className="bg-ivory p-8 md:p-10">
                 <p className="font-display text-2xl text-brand-deep">{d.name}</p>
-                <p className="mt-3 flex items-center gap-2 text-sm"><Mail className="h-4 w-4 text-accent" aria-hidden="true" /><Contactable value={d.email} kind="mail" /></p>
-                <p className="mt-1.5 flex items-center gap-2 text-sm"><Phone className="h-4 w-4 text-accent" aria-hidden="true" /><Contactable value={d.phone} kind="tel" /></p>
+                <p className="mt-4 flex items-center gap-3 text-base"><Mail className="h-5 w-5 text-accent" aria-hidden="true" /><Contactable value={d.email} kind="mail" /></p>
+                <p className="mt-2.5 flex items-center gap-3 text-base"><Phone className="h-5 w-5 text-accent" aria-hidden="true" /><Contactable value={d.phone} kind="tel" /></p>
               </li>
             ))}
           </ul>
