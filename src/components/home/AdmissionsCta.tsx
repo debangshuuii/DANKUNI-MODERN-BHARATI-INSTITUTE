@@ -21,14 +21,6 @@ export function AdmissionsCta() {
             <div className="mt-10 flex flex-wrap gap-3">
               <Link href="/contact" className="btn btn-accent">Make an enquiry <ArrowRight className="arrow h-4 w-4" /></Link>
             </div>
-            <ol className="mt-14 grid grid-cols-5 gap-2 text-[0.72rem] sm:text-xs">
-              {steps.map((s, i) => (
-                <li key={s} className="border-t-2 border-accent/40 pt-3 first:border-accent">
-                  <span className="block font-display text-lg text-accent">{i + 1}</span>
-                  <span className="text-ivory/70">{s}</span>
-                </li>
-              ))}
-            </ol>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5 lg:col-start-8">
             <div className="border border-ivory/15 bg-brand-deep/60 p-8 backdrop-blur-sm md:p-10">
