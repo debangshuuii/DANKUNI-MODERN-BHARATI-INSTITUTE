@@ -55,7 +55,7 @@ export const school = {
       { days: "Sunday & holidays", hours: "Closed" },
     ],
     departments: [
-      { name: "Admissions Office", email: "[ADMISSIONS EMAIL]", phone: "[ADMISSIONS NUMBER]" },
+      { name: "Admissions Office", email: "dmbi9883108399@gmail.com", phone: "9883108399" },
     ],
   },
 
