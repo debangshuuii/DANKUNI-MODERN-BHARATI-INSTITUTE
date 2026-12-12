@@ -7,16 +7,6 @@ import { T } from "@/components/ui/Text";
 import { MapEmbed } from "./MapEmbed";
 import { SocialLinks } from "./Social";
 
-const quick = [
-  { label: "About Us", href: "/about" },
-  { label: "Academics", href: "/academics" },
-  { label: "Admissions", href: "/admissions" },
-  { label: "Campus & Facilities", href: "/campus" },
-  { label: "Beyond Academics", href: "/beyond-academics" },
-  { label: "Student Life", href: "/student-life" },
-  { label: "News & Events", href: "/news" },
-  { label: "Gallery", href: "/gallery" },
-];
 const important = [
   { label: "Mandatory Public Disclosure", href: "/mandatory-disclosure" },
   { label: "Download Centre", href: "/downloads" },
