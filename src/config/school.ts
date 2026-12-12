@@ -56,7 +56,6 @@ export const school = {
     ],
     departments: [
       { name: "Admissions Office", email: "[ADMISSIONS EMAIL]", phone: "[ADMISSIONS NUMBER]" },
-      { name: "Principal's Office", email: "[PRINCIPAL OFFICE EMAIL]", phone: "[PRINCIPAL OFFICE NUMBER]" },
       { name: "Accounts & Fees", email: "[ACCOUNTS EMAIL]", phone: "[ACCOUNTS NUMBER]" },
       { name: "Transport Desk", email: "[TRANSPORT EMAIL]", phone: "[TRANSPORT NUMBER]" },
       { name: "Examinations Cell", email: "[EXAMINATIONS EMAIL]", phone: "[EXAMINATIONS NUMBER]" },
