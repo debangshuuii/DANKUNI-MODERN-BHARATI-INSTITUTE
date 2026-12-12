@@ -19,7 +19,7 @@ export function AdmissionsCta() {
               <T>{`Admissions are open from ${school.grades}, subject to eligibility and seat availability. Our admissions team will guide you through every step.`}</T>
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <Link href="/admissions/enquiry" className="btn btn-accent">Make an enquiry <ArrowRight className="arrow h-4 w-4" /></Link>
+              <Link href="/contact" className="btn btn-accent">Make an enquiry <ArrowRight className="arrow h-4 w-4" /></Link>
               <Link href="/admissions/prospectus" className="btn btn-ghost-light"><Download className="h-4 w-4" /> Download prospectus</Link>
             </div>
             <ol className="mt-14 grid grid-cols-5 gap-2 text-[0.72rem] sm:text-xs">
