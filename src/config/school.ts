@@ -14,7 +14,7 @@
 export const school = {
   name: "Dankuni Modern Bharati Institute",
   shortName: "DMBI",
-  tagline: "[TAGLINE]",
+  tagline: "Where Curiosity Becomes Capability",
   location: { city: "Dankuni", state: "West Bengal", country: "India" },
   established: "2008",
   board: "WBCHSE & WBBSE",
