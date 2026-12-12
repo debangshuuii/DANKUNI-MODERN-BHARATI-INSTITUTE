@@ -73,16 +73,6 @@ export default async function ContactPage() {
         </div>
       </section>
 
-      <section className="py-16 md:py-24" aria-labelledby="write">
-        <div className="container grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-4">
-            <p className="eyebrow">Write to us</p>
-            <h2 id="write" className="mt-4 text-display-md">Send a message</h2>
-            <p className="mt-4 text-ink-soft">Choose the relevant department and we will route your message to the right person. For admissions, please use the <a href="/admissions/enquiry" className="font-semibold text-brand underline">admission enquiry form</a>.</p>
-          </div>
-          <div className="lg:col-span-8"><MessageForm kind="contact" /></div>
-        </div>
-      </section>
     </>
   );
 }
