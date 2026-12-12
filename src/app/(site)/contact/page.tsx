@@ -72,7 +72,6 @@ export default async function ContactPage() {
           </ul>
         </div>
       </section>
-
     </>
   );
 }
