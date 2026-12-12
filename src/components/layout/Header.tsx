@@ -289,7 +289,7 @@ export function Header({ announcements }: { announcements: Announcement[] }) {
             <button onClick={() => setSearchOpen(true)} className="grid h-11 w-11 place-items-center text-brand-deep transition-colors hover:text-accent" aria-label="Search the website">
               <Search className="h-5 w-5" />
             </button>
-            <Link href="/admissions/enquiry" className="btn btn-primary hidden !min-h-[44px] sm:inline-flex">
+            <Link href="/contact" className="btn btn-primary hidden !min-h-[44px] sm:inline-flex">
               Admission Enquiry <ArrowRight className="arrow h-4 w-4" />
             </Link>
             <button onClick={() => setDrawer(true)} className="grid h-11 w-11 place-items-center text-brand-deep lg:hidden" aria-label="Open menu" aria-expanded={drawer}>
