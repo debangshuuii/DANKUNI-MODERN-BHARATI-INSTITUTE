@@ -7,7 +7,6 @@ import { PageHero } from "@/components/ui/PageHero";
 import { T } from "@/components/ui/Text";
 import { MapEmbed } from "@/components/layout/MapEmbed";
 import { SocialLinks, hasSocial } from "@/components/layout/Social";
-import { MessageForm } from "@/components/forms/MessageForm";
 
 export const metadata: Metadata = pageMeta({ title: "Contact Us", description: "Address, phone, email, office hours, directions and department contacts for Dankuni Modern Bharati Institute.", path: "/contact" });
 
