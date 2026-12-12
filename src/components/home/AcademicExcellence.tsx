@@ -46,7 +46,7 @@ export function AcademicExcellence() {
               <motion.div key={p.key} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}>
                 <Photo
                   label={p.photo}
-                  className={p.key === "philosophy" ? "mx-auto aspect-[3/4] w-full max-w-[440px]" : "aspect-[4/3] w-full"}
+                  className={p.key === "philosophy" || p.key === "results" ? "mx-auto aspect-[3/4] w-full max-w-[440px]" : "aspect-[4/3] w-full"}
                   sizes="(min-width:1024px) 55vw, 100vw"
                 />
                 <div className="mt-8">
