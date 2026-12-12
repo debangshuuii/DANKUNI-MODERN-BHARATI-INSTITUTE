@@ -334,7 +334,7 @@ export function Header({ announcements }: { announcements: Announcement[] }) {
                 })}
               </ul>
             </nav>
-            <Link href="/admissions/enquiry" className={`btn btn-primary !min-h-[40px] !px-4 text-sm transition-all duration-500 ${scrolled ? "opacity-100" : "pointer-events-none w-0 !px-0 opacity-0"}`} tabIndex={scrolled ? 0 : -1}>
+            <Link href="/contact" className={`btn btn-primary !min-h-[40px] !px-4 text-sm transition-all duration-500 ${scrolled ? "opacity-100" : "pointer-events-none w-0 !px-0 opacity-0"}`} tabIndex={scrolled ? 0 : -1}>
               Enquire
             </Link>
           </div>
