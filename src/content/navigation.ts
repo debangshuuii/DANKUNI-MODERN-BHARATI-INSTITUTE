@@ -27,7 +27,7 @@ export const mainNav: NavItem[] = [
   { label: "Home", href: "/" },
   {
     label: "Admissions",
-    href: "/admissions",
+    href: "/contact",
     groups: [
       { title: "Applying", links: [{ label: "Admission Overview", href: "/admissions" }, ...linksFor(admissions, ["procedure", "eligibility", "important-dates", "documents", "guidelines"])] },
       { title: "Online", links: linksFor(admissions, ["apply", "enquiry", "status", "faq", "fee-structure", "prospectus"]) },
