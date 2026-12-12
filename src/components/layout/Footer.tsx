@@ -30,7 +30,7 @@ export async function Footer() {
       </div>
 
       <div className="container grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12">
-        <div className="lg:col-span-4">
+        <div className="lg:col-span-6">
           <Link href="/" className="flex items-center gap-3.5">
             <Crest className="h-12 w-12" light />
             <span className="font-display text-2xl text-ivory"><T>{school.name}</T></span>
